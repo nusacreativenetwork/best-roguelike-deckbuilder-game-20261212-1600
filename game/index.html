@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wrecklight — Deck of the Drowned Coast</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #05091a; height: 100%; overflow: hidden; }
+  #stage { display: flex; align-items: center; justify-content: center; height: 100%; }
+  canvas { width: min(100vw, 177.78vh); height: auto; display: block; cursor: pointer;
+           box-shadow: 0 0 60px rgba(20, 80, 120, 0.45); }
+  #status { display: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<div id="status"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
